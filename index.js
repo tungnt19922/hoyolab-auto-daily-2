@@ -218,7 +218,7 @@ async function telegramSend() {
 }
 
 for (const index in cookies) {
-  log('info', `-- CHECKING IN FOR ACCOUNT ${Number(index) + 1} --`)
+  log('info', `-- CHECKING IN FOR ACCOUNT ${Number(index) + 2} --`)
   await run(cookies[index], games[index])
 }
 
